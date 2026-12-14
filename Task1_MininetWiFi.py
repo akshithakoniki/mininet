@@ -59,6 +59,7 @@ def topology():
     net.mobility(sta1, 'stop', time=20, position='95,50,0')
     net.stopMobility(time=21)
 
+    UDP_PORT = 5605
     info("*** CLI is open. Run ping and UDP tests here:\n")
     info("*** 1. Ping test: sta1 ping -c 4 10.0.0.20\n")
     
