@@ -13,7 +13,7 @@ from mn_wifi.net import Mininet_wifi
 from mn_wifi.node import OVSKernelAP
 from mn_wifi.link import wmediumd
 from mn_wifi.wmediumdConnector import interference
-from mn_wifi.cli import CLI_wifi
+from mn_wifi.cli import CLI
 from mininet.node import Controller
 
 def topology():
@@ -61,7 +61,7 @@ def topology():
     info("*** Example: sta1 ping -c 4 10.0.0.20\n")
     info("*** Start UDP server on udp: iperf -s -u -p YOUR_ASSIGNED_PORT\n")
     info("*** Start UDP client on sta1: iperf -c 10.0.0.20 -u -b 10M -t 120 -p YOUR_ASSIGNED_PORT\n")
-    CLI_wifi(net)
+    CLI(net)
     net.stop()
 
 if __name__ == '__main__':
