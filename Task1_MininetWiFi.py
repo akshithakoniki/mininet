@@ -52,7 +52,7 @@ def topology():
     ap2.start([c0])
 
     info("*** STA1 mobility: 10s to 20s, speed 1-5 m/s\n")
-    net.startMobility(sta1, time=0, repetitions=1)
+    net.startMobility(time=0, repetitions=1)
     net.mobility(sta1, 'start', time=10, position='25,50,0')
     net.mobility(sta1, 'stop', time=20, position='95,50,0')
     net.stopMobility(time=21)
