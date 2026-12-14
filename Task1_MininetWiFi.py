@@ -42,8 +42,6 @@ def topology():
     net.setPropagationModel(model='logDistance', exp=3)
     net.configureWifiNodes()
     
-    net.plotGraph(max_x=150, max_y=150)
-
     info("*** Physical linear AP-to-AP link\n")
     net.addLink(ap1, ap2)
 
@@ -59,13 +57,16 @@ def topology():
     net.mobility(sta1, 'stop', time=20, position='95,50,0')
     net.stopMobility(time=21)
 
-    info("*** CLI is open. Run ping and UDP tests here.\n")
-    info("*** Example: sta1 ping -c 4 10.0.0.20\n")
-    info("*** Start UDP server on udp: iperf -s -u -p YOUR_ASSIGNED_PORT\n")
-    info("*** Start UDP client on sta1: iperf -c 10.0.0.20 -u -b 10M -t 120 -p YOUR_ASSIGNED_PORT\n")
+    net.plotGraph(max_x=150, max_y=150)
+
+    info("*** CLI is open. Run ping and UDP tests here:\n")
+    info("*** 1. Ping test: sta1 ping -c 4 10.0.0.20\n")
+    
+    info(f"*** 2. Start UDP server: udp iperf -s -u -p 5605 &\n")
+    info(f"*** 3. Start UDP client: sta1 iperf -c 10.0.0.20 -u -b 10M -t 120 -p 5605 \n")
     CLI(net)
     net.stop()
-
+    
 if __name__ == '__main__':
     setLogLevel('info')
     topology()
