@@ -23,13 +23,13 @@ def topology():
     info("*** Adding controller and nodes\n")
     c0 = net.addController('c0', controller=Controller)
     ap1 = net.addAccessPoint('ap1', ssid='7COM2008-WIFI',
-        mode='g', channel='1', failMode='standalone',
+       mode='g', channel='6', failMode='standalone',
         encrypt='wpa2', passwd='studentID',
-        position='20,50,0', range=35)
+        position='10,50,0', range=50))
     ap2 = net.addAccessPoint('ap2', ssid='7COM2008-WIFI',
         mode='g', channel='6', failMode='standalone',
         encrypt='wpa2', passwd='studentID',
-        position='100,50,0', range=35)
+        position='90,50,0', range=50)
 
     sta1 = net.addStation('sta1', ip='10.0.0.10/24',
         mac='02:00:00:00:00:10', position='25,50,0',
