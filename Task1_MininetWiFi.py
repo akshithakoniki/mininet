@@ -41,7 +41,9 @@ def topology():
     info("*** Configuring propagation and radio\n")
     net.setPropagationModel(model='logDistance', exp=3)
     net.configureWifiNodes()
-    
+
+    net.plotGraph(max_x=150, max_y=150)
+
     info("*** Physical linear AP-to-AP link\n")
     net.addLink(ap1, ap2)
 
@@ -56,8 +58,6 @@ def topology():
     net.mobility(sta1, 'start', time=10, position='25,50,0')
     net.mobility(sta1, 'stop', time=20, position='95,50,0')
     net.stopMobility(time=21)
-
-    net.plotGraph(max_x=150, max_y=150)
 
     info("*** CLI is open. Run ping and UDP tests here:\n")
     info("*** 1. Ping test: sta1 ping -c 4 10.0.0.20\n")
