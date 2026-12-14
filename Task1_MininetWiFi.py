@@ -41,6 +41,8 @@ def topology():
     info("*** Configuring propagation and radio\n")
     net.setPropagationModel(model='logDistance', exp=3)
     net.configureWifiNodes()
+    
+    net.plotGraph(max_x=150, max_y=150)
 
     info("*** Physical linear AP-to-AP link\n")
     net.addLink(ap1, ap2)
