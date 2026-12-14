@@ -25,7 +25,7 @@ def topology():
     ap1 = net.addAccessPoint('ap1', ssid='7COM2008-WIFI',
        mode='g', channel='6', failMode='standalone',
         encrypt='wpa2', passwd='studentID',
-        position='10,50,0', range=50))
+        position='10,50,0', range=50)
     ap2 = net.addAccessPoint('ap2', ssid='7COM2008-WIFI',
         mode='g', channel='6', failMode='standalone',
         encrypt='wpa2', passwd='studentID',
