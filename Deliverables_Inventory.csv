@@ -1,0 +1,9 @@
+Task,File(s),Status / action
+Task 1,Task1_MininetWiFi.py,Python script; needs lab testing and allocated UDP port
+Task 1,Configuration_Tables.xlsx,Example completed values; confirm/replace allocated identifiers
+Task 2,Task2_Mininet_ONOS.py,Python script; configure ONOS controller and allocated host/server
+Task 2,Configuration_Tables.xlsx,Example table; replace values if allocation differs
+Task 3,Task3_Mininet_Cloud.py,Python script; replace URL after deployment
+Task 3,Task3_Website/index.html + style.css,Static website source for GitHub/Render
+Task 4,Coursework_Report_Structure.docx,Draft discussion and report structure; add checked citations
+All tasks,Demonstration_Checklist.docx,Run sheet and evidence checklist
